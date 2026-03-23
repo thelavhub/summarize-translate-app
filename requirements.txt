@@ -1,0 +1,11 @@
+numpy
+streamlit
+transformers
+torch
+sentencepiece
+accelerate
+pymupdf
+pytesseract
+pdf2image
+Pillow
+deep-translator
